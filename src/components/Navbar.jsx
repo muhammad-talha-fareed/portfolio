@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Github, Menu, X } from 'lucide-react';
+import { Github, Linkedin, Menu, X } from 'lucide-react';
 import { personalData } from '../data/portfolioData';
 
 export default function Navbar({ hidden }) {
@@ -78,6 +78,15 @@ export default function Navbar({ hidden }) {
             <Github className="w-3.5 h-3.5" aria-hidden="true" />
             GitHub
           </a>
+          <a
+            href={personalData.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-dev-surface hover:bg-dev-elevated text-dev-text border border-dev-border text-xs font-semibold transition-colors"
+          >
+            <Linkedin className="w-3.5 h-3.5" aria-hidden="true" />
+            LinkedIn
+          </a>
 
         </div>
 
@@ -128,6 +137,16 @@ export default function Navbar({ hidden }) {
               >
                 <Github className="w-3.5 h-3.5" aria-hidden="true" />
                 GitHub
+              </a>
+              <a
+                href={personalData.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setMobileMenuOpen(false)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-dev-surface hover:bg-dev-elevated text-dev-text border border-dev-border text-xs font-semibold transition-colors"
+              >
+                <Linkedin className="w-3.5 h-3.5" aria-hidden="true" />
+                LinkedIn
               </a>
             </div>
 

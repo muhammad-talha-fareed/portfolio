@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, MessageSquare } from 'lucide-react';
+import { Github, Linkedin, MessageSquare } from 'lucide-react';
 import { personalData } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
 import Reveal from './Reveal';
@@ -30,6 +30,15 @@ export default function Contact() {
           >
             <Github className="w-4 h-4" aria-hidden="true" />
             GitHub profile
+          </a>
+          <a
+            href={personalData.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-dev-borderStrong text-sm font-semibold text-dev-text hover:bg-dev-elevated transition-colors"
+          >
+            <Linkedin className="w-4 h-4" aria-hidden="true" />
+            LinkedIn profile
           </a>
         </Reveal>
         <footer className="mt-16 pt-8 border-t border-dev-border flex flex-wrap justify-between gap-4 text-xs text-dev-muted">

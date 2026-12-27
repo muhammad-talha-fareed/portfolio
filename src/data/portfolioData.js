@@ -6,6 +6,7 @@ export const personalData = {
   bio: 'I build desktop and web apps in C# and SQL Server, and I like knowing how things work down to the logic gate.',
   location: 'Lahore, Pakistan',
   github: 'https://github.com/muhammad-talha-fareed',
+  linkedin: 'https://www.linkedin.com/in/talha-farid-9a4579395',
   issues: 'https://github.com/muhammad-talha-fareed/portfolio/issues/new',
 };
 
