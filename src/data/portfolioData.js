@@ -46,13 +46,14 @@ export const projectsData = [
   },
   {
     id: 'water-level-indicator',
+    simulator: true,
     image: '/projects/water-level-indicator.webp',
     title: 'Water Level Indicator',
     category: 'Hardware',
     status: 'Complete',
     summary: 'A breadboard circuit that reads four water levels and answers with LEDs and a buzzer. No microcontroller.',
     description:
-      'A digital logic design lab project by a team of four. Wire probes feed a 74HC04 inverter, and a ULN2003A driver switches the LEDs and buzzer. You can try a simulation of it further down this page.',
+      'A digital logic design lab project by a team of four. Wire probes feed a 74HC04 inverter, and a ULN2003A driver switches the LEDs and buzzer. Move the slider below to run its truth table.',
     tech: ['74HC04', 'ULN2003A', 'Digital logic'],
     highlights: ['Four detection levels', 'Passed all 6 lab tests', 'Runs on a 9V battery'],
     github: `${source}/water-level-indicator`,

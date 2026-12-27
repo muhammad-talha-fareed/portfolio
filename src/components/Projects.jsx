@@ -4,6 +4,7 @@ import { projectsData } from '../data/portfolioData';
 import { Github, Cpu, Globe, Monitor, Terminal, Layout, MessageSquare, X, CheckCircle2, Layers } from 'lucide-react';
 import SectionHeader from './SectionHeader';
 import Reveal from './Reveal';
+import WaterLevel from './WaterLevel';
 
 export default function Projects({ selectedProject, setSelectedProject }) {
   const modalRef = useRef(null);
@@ -211,6 +212,8 @@ export default function Projects({ selectedProject, setSelectedProject }) {
                 <p className="text-dev-text text-sm sm:text-base leading-relaxed">
                   {selectedProject.description}
                 </p>
+
+                {selectedProject.simulator && <WaterLevel />}
 
                 <div className="bg-[#0d1117] rounded-xl p-5 border border-dev-border space-y-3">
                   <h4 className="text-xs font-mono font-semibold text-dev-accentHover flex items-center gap-2">

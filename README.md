@@ -17,7 +17,3 @@ Portfolio of Muhammad Talha Fareed, software engineering student at UET Lahore, 
 `projects/` is excluded from the deployed site by `.vercelignore`.
 
 Text and project data live in `src/data/portfolioData.js`.
-
-## Credit
-
-Forked from [Qadees Asghar's portfolio](https://github.com/Qadees-Asghar/portfolio), which provided the design and structure.

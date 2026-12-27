@@ -34,10 +34,6 @@ export default function Contact() {
         </Reveal>
         <footer className="mt-16 pt-8 border-t border-dev-border flex flex-wrap justify-between gap-4 text-xs text-dev-muted">
           <p>&copy; {new Date().getFullYear()} {personalData.name}</p>
-          <p>
-            Design based on{' '}
-            <a className="underline hover:text-white" href="https://github.com/Qadees-Asghar/portfolio">Qadees Asghar's portfolio</a>
-          </p>
         </footer>
       </div>
     </section>

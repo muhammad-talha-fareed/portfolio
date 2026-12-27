@@ -15,7 +15,6 @@ export default function Navbar({ hidden }) {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Projects', href: '#projects' },
-    { name: 'Simulator', href: '#simulator' },
     { name: 'Education', href: '#education' },
     { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
