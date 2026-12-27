@@ -1,0 +1,17 @@
+@model LoginModel
+@{ ViewData["Title"] = "Sign in"; }
+<div class="panel signin">
+    <h1>Sign in to CampusLink</h1>
+    <form asp-action="Login" asp-route-returnUrl="@ViewData["ReturnUrl"]" method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+        <label asp-for="Email" class="form-label"></label>
+        <input asp-for="Email" class="form-control mb-3" autocomplete="username" />
+        <label asp-for="Password" class="form-label"></label>
+        <input asp-for="Password" class="form-control mb-3" autocomplete="current-password" />
+        <div class="form-check mb-3">
+            <input asp-for="RememberMe" class="form-check-input" />
+            <label asp-for="RememberMe" class="form-check-label">Keep me signed in</label>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Sign in</button>
+    </form>
+</div>

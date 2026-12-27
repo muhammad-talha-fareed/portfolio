@@ -9,11 +9,6 @@ dist-ssr
 
 # Workspace archives & extracted folders
 *.zip
-extracted_qadees
-extracted_linquora
-extracted_servigo2
-servigo
-Project
 
 # Logs & Environment
 *.log
@@ -25,3 +20,8 @@ Project
 .idea
 .DS_Store
 Thumbs.db
+
+.vercel
+bin
+obj
+.vs

@@ -1,0 +1,199 @@
+body { font-family: 'Segoe UI', sans-serif; margin:0; padding-top:70px; background:#f5f7fb; }
+
+/* Navbar */
+.navbar { box-shadow:0 5px 20px rgba(0,0,0,0.3); }
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background-image: url('../images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Stats */
+.stats { background:#fff; }
+.counter { font-size:3rem; font-weight:700; color:#0d6efd; }
+
+/* Features */
+.feature-box { background:white; padding:30px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,.15); transition:.4s; }
+.feature-box:hover { transform:translateY(-8px); }
+
+/* Process */
+.process-step { background:white; padding:20px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,.1); transition:.3s; }
+.process-step:hover { transform:translateY(-5px); }
+
+/* Universities */
+.uni-card { background:white; border-radius:15px; box-shadow:0 10px 25px rgba(0,0,0,.15); transition:.4s; }
+.uni-card img { width:100%; height:200px; object-fit:contain; background:white; padding:15px; }
+.uni-card:hover { transform:scale(1.05); }
+
+/* Dashboard */
+.dashboard { display:flex; min-height:100vh; }
+.sidebar { width:220px; background:#111; color:white; padding:30px; }
+.sidebar h3 { margin-bottom:30px; }
+.sidebar a { display:block; color:#ccc; text-decoration:none; margin-bottom:15px; transition:.3s; }
+.sidebar a:hover { color:white; transform:translateX(5px); }
+.sidebar .logout { color:#ff5a5a; }
+.main-content { flex:1; padding:40px; background:#f5f7fb; }
+.stat-card { background:white; padding:25px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,.1); margin-bottom:15px; transition:.3s; }
+.stat-card:hover { transform:translateY(-8px); }
+.timeline { list-style:none; padding-left:0; margin-top:20px; }
+.timeline li { padding:15px; margin-bottom:10px; border-left:5px solid #ccc; background:white; border-radius:8px; }
+.timeline li.done { border-color:#28a745; }
+.timeline li.active { border-color:#0d6efd; font-weight:bold; }
+.upload-box { background:white; padding:40px; border-radius:15px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,.15); }
+
+/* Footer */
+.footer { background:#111; color:white; text-align:center; padding:20px; }
+
+/* Responsive */
+@media (max-width:768px) {
+  .hero h1 { font-size:2rem; }
+  .hero p { font-size:1rem; }
+  .sidebar { width:60px; padding:15px; }
+  .sidebar h3 { display:none; }
+}
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f5f6fa;
+}
+
+.sidebar {
+  height: 100vh;
+}
+
+.sidebar .nav-link {
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.sidebar .nav-link.active {
+  background-color: #007bff;
+  color: white !important;
+  border-radius: 5px;
+}
+
+.card h3 {
+  color: #007bff;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #555;
+}
+/* ===== Sidebar Styling ===== */
+.sidebar .nav-link {
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #007bff;
+  color: white !important;
+  border-radius: 5px;
+}
+
+.sidebar .nav-link.active {
+  background-color: #007bff;
+  color: white !important;
+  border-radius: 5px;
+}
+/* Make homepage title more prominent */
+.section-title {
+  font-size: 3rem;        /* Bigger font */
+  font-weight: 700;       /* Bold */
+  color: #0d6efd;         /* Bright Bootstrap primary color */
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2); /* Subtle shadow for depth */
+}
+/* Hero Section */
+.home-hero {
+  background-color: #f8f9fa;  /* Light grey background when no image */
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.home-hero .section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0d6efd;   /* Bootstrap primary color */
+  margin-bottom: 20px;
+}
+
+.home-hero .hero-subtitle {
+  font-size: 1.25rem;
+  color: #495057;   /* Dark grey text */
+}
+
+/* Counters */
+.card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #495057;
+}
+
+/* OPTIONAL: Add background image later */
+#hero.with-bg {
+  background: url('images/hero-bg.jpg') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+}
+/* Hero Section */
+.home-hero {
+  background-color: #f8f9fa;  /* Light grey if no image */
+  padding: 120px 20px;
+  text-align: center;
+}
+
+/* Title and subtitle */
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0d6efd;   /* Bootstrap primary color */
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #495057;
+}
+
+/* Buttons */
+.hero-buttons .btn {
+  font-size: 1.1rem;
+  padding: 10px 25px;
+}
+
+/* Counters */
+.card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #495057;
+}
+
+/* OPTIONAL: Add background image later */
+.home-hero.with-bg {
+  background: url('images/hero-bg.jpg') no-repeat center center;
+  background-size: cover;
+  color: #fff;
+}
+
+
+
+
+
+

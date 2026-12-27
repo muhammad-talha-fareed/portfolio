@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Github, Linkedin, Menu, X, Download } from 'lucide-react';
+import { Github, Menu, X } from 'lucide-react';
 import { personalData } from '../data/portfolioData';
 
 export default function Navbar({ hidden }) {
@@ -15,8 +15,8 @@ export default function Navbar({ hidden }) {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Projects', href: '#projects' },
+    { name: 'Simulator', href: '#simulator' },
     { name: 'Education', href: '#education' },
-    { name: 'Certificates', href: '#certificates' },
     { name: 'Skills', href: '#skills' },
     { name: 'Contact', href: '#contact' },
   ];
@@ -36,18 +36,18 @@ export default function Navbar({ hidden }) {
         <a
           href="#about"
           className="flex items-center gap-3 shrink-0 group"
-          aria-label="Qadees Asghar — back to top"
+          aria-label="Talha Fareed — back to top"
         >
           <img
-            src="/logo.png"
-            alt="QA"
+            src="/logo.svg"
+            alt=""
             width="36"
             height="36"
             className="w-9 h-9 rounded-lg object-cover border border-dev-borderStrong"
           />
           <div className="leading-tight">
             <span className="font-semibold text-dev-text tracking-tight text-base group-hover:text-dev-accentHover transition-colors whitespace-nowrap block">
-              Qadees Asghar
+              Talha Fareed
             </span>
           </div>
         </a>
@@ -71,7 +71,7 @@ export default function Navbar({ hidden }) {
         {/* Desktop Quick Actions */}
         <div className="hidden xl:flex items-center gap-2.5 shrink-0">
           <a
-            href={personalData.socials.github}
+            href={personalData.github}
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-dev-surface hover:bg-dev-elevated text-dev-text border border-dev-border text-xs font-semibold transition-colors"
@@ -79,36 +79,11 @@ export default function Navbar({ hidden }) {
             <Github className="w-3.5 h-3.5" aria-hidden="true" />
             GitHub
           </a>
-          <a
-            href={personalData.socials.linkedin}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-dev-surface hover:bg-dev-elevated text-dev-text border border-dev-border text-xs font-semibold transition-colors"
-          >
-            <Linkedin className="w-3.5 h-3.5" aria-hidden="true" />
-            LinkedIn
-          </a>
-          <a
-            href={personalData.cvUrl}
-            download={personalData.cvFileName}
-            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-dev-accent hover:bg-dev-accentHover text-white text-xs font-semibold transition-colors whitespace-nowrap"
-          >
-            <Download className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>CV</span>
-          </a>
 
         </div>
 
         {/* Tablet & Mobile Controls (< 1024px) */}
         <div className="flex xl:hidden items-center gap-2">
-          <a
-            href={personalData.cvUrl}
-            download={personalData.cvFileName}
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-dev-accent hover:bg-dev-accentHover text-white text-xs font-semibold transition-colors"
-          >
-            <Download className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>CV</span>
-          </a>
           <button
             type="button"
             onClick={() => setMobileMenuOpen((open) => !open)}
@@ -146,7 +121,7 @@ export default function Navbar({ hidden }) {
             <div className="flex items-center gap-2">
 
               <a
-                href={personalData.socials.github}
+                href={personalData.github}
                 target="_blank"
                 rel="noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
@@ -154,25 +129,6 @@ export default function Navbar({ hidden }) {
               >
                 <Github className="w-3.5 h-3.5" aria-hidden="true" />
                 GitHub
-              </a>
-              <a
-                href={personalData.socials.linkedin}
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-dev-surface hover:bg-dev-elevated text-dev-text border border-dev-border text-xs font-semibold transition-colors"
-              >
-                <Linkedin className="w-3.5 h-3.5" aria-hidden="true" />
-                LinkedIn
-              </a>
-              <a
-                href={personalData.cvUrl}
-                download={personalData.cvFileName}
-                onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-dev-accent text-white text-xs font-semibold"
-              >
-                <Download className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Download CV</span>
               </a>
             </div>
 

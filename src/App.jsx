@@ -1,13 +1,11 @@
 import React, { useState, Suspense, lazy } from 'react';
-import { Analytics } from '@vercel/analytics/react';
-import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Cursor from './components/Cursor';
 
 const Projects = lazy(() => import('./components/Projects'));
 const Education = lazy(() => import('./components/Education'));
-const Certificates = lazy(() => import('./components/Certificates'));
+const WaterLevel = lazy(() => import('./components/WaterLevel'));
 const Skills = lazy(() => import('./components/Skills'));
 const Contact = lazy(() => import('./components/Contact'));
 
@@ -31,16 +29,14 @@ export default function App() {
 
         <Suspense fallback={<SectionFallback />}>
           <Projects selectedProject={selectedProject} setSelectedProject={setSelectedProject} />
+          <WaterLevel />
           <Education />
-          <Certificates />
           <Skills />
           <Contact />
         </Suspense>
       </main>
 
       <Cursor />
-      <Analytics />
-      <SpeedInsights />
     </div>
   );
 }

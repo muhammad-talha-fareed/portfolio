@@ -1,0 +1,24 @@
+/* Change these tokens to restyle the whole app. */
+:root {
+  --ink: #16263d;
+  --accent: #0f6e72;
+  --signal: #f2b134;
+  --page: #f3f6f8;
+  --surface: #ffffff;
+  --line: #d5dde5;
+}
+body { background: var(--page); color: var(--ink); font-family: "Source Sans 3", "Segoe UI", sans-serif; }
+h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 1rem; }
+h2 { font-size: 1.25rem; font-weight: 600; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; padding: .75rem 1.5rem;
+  background: var(--ink); border-bottom: 4px solid var(--signal); }
+.topbar a { color: #fff; text-decoration: none; }
+.topbar nav { display: flex; gap: 1rem; margin-right: auto; }
+.topbar nav a:hover { text-decoration: underline; }
+.brand { font-weight: 700; font-size: 1.25rem; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1.25rem; }
+.signin { max-width: 26rem; margin: 10vh auto; border-top: 4px solid var(--signal); }
+.btn-primary { --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--ink); --bs-btn-hover-border-color: var(--ink);
+  --bs-btn-active-bg: var(--ink); --bs-btn-active-border-color: var(--ink); }
+:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }

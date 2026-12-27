@@ -1,0 +1,4 @@
+@{ ViewData["Title"] = "Home"; }
+<h1>Welcome to CampusLink</h1>
+<p>You are signed in as <strong>@User.Identity!.Name</strong>.</p>
+<p>Your role: @(string.Join(", ", AppRoles.All.Where(User.IsInRole)))</p>

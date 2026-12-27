@@ -1,0 +1,52 @@
+@model UsersPageModel
+@{ ViewData["Title"] = "Users"; }
+<h1>Users</h1>
+@if (TempData["Message"] is string message)
+{
+    <div class="alert alert-success" role="status">@message</div>
+}
+<div class="row g-4">
+    <section class="col-lg-8">
+        <form method="get" asp-action="Index" class="d-flex gap-2 mb-3" role="search">
+            <input name="search" value="@Model.Search" class="form-control" placeholder="Name or email" aria-label="Search users" />
+            <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+        <div class="table-responsive panel">
+            <table class="table mb-0">
+                <thead><tr><th>Name</th><th>Email</th><th>Role</th></tr></thead>
+                <tbody>
+                @foreach (var user in Model.Users)
+                {
+                    <tr><td>@user.FullName</td><td>@user.Email</td><td>@user.Roles</td></tr>
+                }
+                @if (Model.Users.Count == 0)
+                {
+                    <tr><td colspan="3">No users match. Try a shorter search.</td></tr>
+                }
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="col-lg-4">
+        <div class="panel">
+            <h2>Add a user</h2>
+            <form asp-action="Create" method="post">
+                <div asp-validation-summary="All" class="text-danger"></div>
+                <label asp-for="NewUser.FullName" class="form-label"></label>
+                <input asp-for="NewUser.FullName" class="form-control mb-2" />
+                <label asp-for="NewUser.Email" class="form-label"></label>
+                <input asp-for="NewUser.Email" class="form-control mb-2" autocomplete="off" />
+                <label asp-for="NewUser.Password" class="form-label"></label>
+                <input asp-for="NewUser.Password" class="form-control mb-2" autocomplete="new-password" />
+                <label asp-for="NewUser.Role" class="form-label"></label>
+                <select asp-for="NewUser.Role" class="form-select mb-3">
+                    @foreach (var role in AppRoles.All.Reverse())
+                    {
+                        <option value="@role">@role</option>
+                    }
+                </select>
+                <button type="submit" class="btn btn-primary">Create user</button>
+            </form>
+        </div>
+    </section>
+</div>

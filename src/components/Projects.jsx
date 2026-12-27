@@ -91,7 +91,7 @@ export default function Projects({ selectedProject, setSelectedProject }) {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeader title={<span id="projects-heading">Projects</span>} />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {projectsData.map((project, idx) => (
             <Reveal key={project.id} delay={(idx % 3) * 50} className="flex">
               <article className="dev-card dev-card-interactive group rounded-xl overflow-hidden flex flex-col w-full">
@@ -113,7 +113,7 @@ export default function Projects({ selectedProject, setSelectedProject }) {
                 </button>
                 <div className="p-3.5 flex flex-col flex-1">
                   <p className="font-mono text-xs text-dev-muted truncate">
-                    {project.github.split('/').pop()}
+                    {project.status}
                   </p>
                   <h3 className="mt-1 text-base font-bold text-white">{project.title}</h3>
                   <p className="mt-1.5 text-xs text-dev-muted leading-relaxed line-clamp-3">{project.summary}</p>
@@ -151,7 +151,7 @@ export default function Projects({ selectedProject, setSelectedProject }) {
 
         <div className="mt-8 flex justify-center">
           <a
-            href="https://github.com/Qadees-Asghar?tab=repositories"
+            href="https://github.com/muhammad-talha-fareed?tab=repositories"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-dev-borderStrong text-sm font-semibold text-dev-text hover:bg-dev-elevated hover:border-dev-accent transition-colors"
